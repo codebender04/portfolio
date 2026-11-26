@@ -303,6 +303,32 @@ projCards.forEach(card => card.addEventListener('animationend', e => {
     if (e.animationName === 'popIn') card.classList.remove('pop-in');
 }));
 
+/* ── Thumbnail videos: load when near the screen, play only while visible ── */
+// Each <video> tries Name.mp4 first and falls back to Name.gif if the MP4 isn't there yet.
+function fallBackToGif(video) {
+    const img = document.createElement('img');
+    img.src = video.dataset.fallback;
+    img.alt = video.getAttribute('aria-label') || '';
+    img.onerror = () => { img.style.display = 'none'; };
+    video.replaceWith(img);
+}
+
+const videoObs = new IntersectionObserver(entries => {
+    entries.forEach(({ target: video, isIntersecting }) => {
+        if (isIntersecting) {
+            if (!video.src) {
+                video.muted = true;
+                video.addEventListener('error', () => { videoObs.unobserve(video); fallBackToGif(video); }, { once: true });
+                video.src = video.dataset.src;
+            }
+            video.play().catch(() => {});
+        } else if (video.src) {
+            video.pause();
+        }
+    });
+}, { rootMargin: '200px 0px' });
+document.querySelectorAll('video.thumb-video').forEach(v => videoObs.observe(v));
+
 /* ── Project cards: 3D tilt + glare following the mouse ── */
 if (!reducedMotion && window.matchMedia('(hover: hover)').matches) {
     projCards.forEach(card => {

@@ -176,13 +176,33 @@
             <button class="filter-btn" data-filter="pc">PC</button>
             <button class="filter-btn" data-filter="mobile">Mobile</button>
             <button class="filter-btn" data-filter="multiplayer">Multiplayer</button>
+            <button class="filter-btn" data-filter="jam">Game Jam</button>
         </div>
 
         <div class="projects-grid">
-            <article class="proj-card reveal" data-tags="pc" style="--c:var(--yellow)">
-                <span class="proj-sticker">New!</span>
+            <article class="proj-card reveal" data-tags="multiplayer, pc" style="--c:var(--red)">
+                <span class="proj-sticker">Coming soon</span>
                 <div class="proj-thumb">
-                    <img src="SHOT.gif" alt="SHOT gameplay" loading="lazy" onerror="this.style.display='none'">
+                    <img src="Let Me Cook.png" alt="Let Me Cook gameplay" loading="lazy" onerror="this.style.display='none'">
+                    <div class="proj-thumb-placeholder">Let Me Cook</div>
+                </div>
+                <div class="proj-body">
+                    <h3>Let Me Cook</h3>
+                    <p>A multiplayer cooking battle: cook the best dish, and swing pans, knives or throw food, dishes to sabotage
+                        (or even take out) the rival chef. Pick unique roguelike chef specialties between the 3 courses.</p>
+                    <ul class="project-tags">
+                        <li>Unity</li><li>Netcode for GO</li>
+                    </ul>
+                    <div class="proj-links">
+                        <span class="pbtn pbtn-sm pbtn-locked">In development</span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="proj-card reveal" data-tags="pc" style="--c:var(--yellow)">
+                <span class="proj-sticker">Incremental</span>
+                <div class="proj-thumb">
+                    <video class="thumb-video" data-src="SHOT.mp4" data-fallback="SHOT.gif" muted loop playsinline preload="none" aria-label="SHOT gameplay"></video>
                     <div class="proj-thumb-placeholder">SHOT</div>
                 </div>
                 <div class="proj-body">
@@ -202,7 +222,7 @@
             <article class="proj-card reveal" data-tags="pc" style="--c:var(--pink)">
                 <span class="proj-sticker">Puzzle</span>
                 <div class="proj-thumb">
-                    <img src="BUN thumbnail.gif" alt="BUN gameplay" loading="lazy" onerror="this.style.display='none'">
+                    <video class="thumb-video" data-src="BUN thumbnail.mp4" data-fallback="BUN thumbnail.gif" muted loop playsinline preload="none" aria-label="BUN gameplay"></video>
                     <div class="proj-thumb-placeholder">BUN</div>
                 </div>
                 <div class="proj-body">
@@ -221,7 +241,7 @@
             <article class="proj-card reveal" data-tags="multiplayer, pc" style="--c:var(--mint)">
                 <span class="proj-sticker">Co-op</span>
                 <div class="proj-thumb">
-                    <img src="Kitchen Chaos thumbnail.gif" alt="Kitchen Chaos gameplay" loading="lazy" onerror="this.style.display='none'">
+                    <video class="thumb-video" data-src="Kitchen Chaos thumbnail.mp4" data-fallback="Kitchen Chaos thumbnail.gif" muted loop playsinline preload="none" aria-label="Kitchen Chaos gameplay"></video>
                     <div class="proj-thumb-placeholder">Kitchen Chaos</div>
                 </div>
                 <div class="proj-body">
@@ -237,10 +257,29 @@
                 </div>
             </article>
 
-            <article class="proj-card reveal" data-tags="pc" style="--c:var(--sky)">
+            <article class="proj-card reveal" data-tags="pc, jam" style="--c:var(--yellow)">
                 <span class="proj-sticker">Game jam</span>
                 <div class="proj-thumb">
-                    <img src="Robby Raccoon.gif" alt="Robby Raccoon gameplay" loading="lazy" onerror="this.style.display='none'">
+                    <video class="thumb-video" data-src="The Luckiest.mp4" data-fallback="The Luckiest.gif" muted loop playsinline preload="none" aria-label="The Luckiest gameplay"></video>
+                    <div class="proj-thumb-placeholder">The Luckiest</div>
+                </div>
+                <div class="proj-body">
+                    <h3>The Luckiest</h3>
+                    <p>A press-your-luck game: pick your odds from 1% to 99%, where lower odds pay more. Bank points
+                        over 10 attempts, but one miss wipes them all. Climb the online leaderboard.</p>
+                    <ul class="project-tags">
+                        <li>Unity Game Jam 2026</li><li>Unity</li><li>Theme: Lucky Number</li><li>Online Leaderboard</li>
+                    </ul>
+                    <div class="proj-links">
+                        <a href="https://codebender04.itch.io/the-luckiest" class="pbtn pbtn-sm pbtn-red" target="_blank" rel="noopener">▶ Play on itch</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="proj-card reveal" data-tags="pc, jam" style="--c:var(--sky)">
+                <span class="proj-sticker">Game jam</span>
+                <div class="proj-thumb">
+                    <video class="thumb-video" data-src="Robby Raccoon.mp4" data-fallback="Robby Raccoon.gif" muted loop playsinline preload="none" aria-label="Robby Raccoon gameplay"></video>
                     <div class="proj-thumb-placeholder">Robby Raccoon</div>
                 </div>
                 <div class="proj-body">
@@ -256,10 +295,10 @@
                 </div>
             </article>
 
-            <article class="proj-card reveal" data-tags="pc" style="--c:var(--red)">
+            <article class="proj-card reveal" data-tags="pc, jam" style="--c:var(--red)">
                 <span class="proj-sticker">Game jam</span>
                 <div class="proj-thumb">
-                    <img src="Chromask thumbnail.gif" alt="Chromask gameplay" loading="lazy" onerror="this.style.display='none'">
+                    <video class="thumb-video" data-src="Chromask thumbnail.mp4" data-fallback="Chromask thumbnail.gif" muted loop playsinline preload="none" aria-label="Chromask gameplay"></video>
                     <div class="proj-thumb-placeholder">Chromask</div>
                 </div>
                 <div class="proj-body">
@@ -277,7 +316,7 @@
             <article class="proj-card reveal" data-tags="pc" style="--c:var(--mint)">
                 <span class="proj-sticker">Tech demo</span>
                 <div class="proj-thumb">
-                    <img src="Conway's Game of Life thumbnail.gif" alt="Conway's Game of Life simulation" loading="lazy" onerror="this.style.display='none'">
+                    <video class="thumb-video" data-src="Conway's Game of Life thumbnail.mp4" data-fallback="Conway's Game of Life thumbnail.gif" muted loop playsinline preload="none" aria-label="Conway's Game of Life simulation"></video>
                     <div class="proj-thumb-placeholder">Conway's Game of Life</div>
                 </div>
                 <div class="proj-body">
@@ -295,7 +334,7 @@
             <article class="proj-card reveal" data-tags="pc" style="--c:var(--yellow)">
                 <span class="proj-sticker">Art + design</span>
                 <div class="proj-thumb">
-                    <img src="Buzzle thumbnail.gif" alt="Buzzle gameplay" loading="lazy" onerror="this.style.display='none'">
+                    <video class="thumb-video" data-src="Buzzle thumbnail.mp4" data-fallback="Buzzle thumbnail.gif" muted loop playsinline preload="none" aria-label="Buzzle gameplay"></video>
                     <div class="proj-thumb-placeholder">Buzzle</div>
                 </div>
                 <div class="proj-body">
@@ -314,7 +353,7 @@
             <article class="proj-card reveal mobile-project mobile-start" data-tags="mobile" style="--c:var(--pink)">
                 <span class="proj-sticker">Mobile</span>
                 <div class="proj-thumb">
-                    <img src="Battle Balls thumbnail.gif" alt="Battle Balls gameplay" loading="lazy" onerror="this.style.display='none'">
+                    <video class="thumb-video" data-src="Battle Balls thumbnail.mp4" data-fallback="Battle Balls thumbnail.gif" muted loop playsinline preload="none" aria-label="Battle Balls gameplay"></video>
                     <div class="proj-thumb-placeholder">Battle Balls</div>
                 </div>
                 <div class="proj-body">
@@ -332,7 +371,7 @@
             <article class="proj-card reveal mobile-project" data-tags="mobile" style="--c:var(--sky)">
                 <span class="proj-sticker">Mobile</span>
                 <div class="proj-thumb">
-                    <img src="Word Cloud Clues thumbnail.gif" alt="Word Cloud Clues gameplay" loading="lazy" onerror="this.style.display='none'">
+                    <video class="thumb-video" data-src="Word Cloud Clues thumbnail.mp4" data-fallback="Word Cloud Clues thumbnail.gif" muted loop playsinline preload="none" aria-label="Word Cloud Clues gameplay"></video>
                     <div class="proj-thumb-placeholder">Word Cloud Clues</div>
                 </div>
                 <div class="proj-body">
@@ -351,7 +390,7 @@
             <article class="proj-card reveal mobile-project" data-tags="mobile" style="--c:var(--red)">
                 <span class="proj-sticker">Mobile</span>
                 <div class="proj-thumb">
-                    <img src="Mahjong Match.gif" alt="Mahjong Match gameplay" loading="lazy" onerror="this.style.display='none'">
+                    <video class="thumb-video" data-src="Mahjong Match.mp4" data-fallback="Mahjong Match.gif" muted loop playsinline preload="none" aria-label="Mahjong Match gameplay"></video>
                     <div class="proj-thumb-placeholder">Mahjong Match</div>
                 </div>
                 <div class="proj-body">

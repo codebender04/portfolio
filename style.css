@@ -72,6 +72,14 @@ a, button { color: inherit; }
 .pbtn-white { --bg: var(--white); }
 .pbtn-sm { padding: 7px 12px; font-size: 0.72rem; box-shadow: 3px 3px 0 var(--ink); }
 .pbtn-sm:hover { box-shadow: 5px 5px 0 var(--ink); }
+.pbtn-locked, .pbtn-locked:hover, .pbtn-locked:active {
+    --bg: var(--paper-2);
+    color: var(--ink-soft);
+    border-style: dashed;
+    box-shadow: none;
+    transform: none;
+    cursor: default;
+}
 
 .sticker {
     display: inline-block;
@@ -578,7 +586,7 @@ a, button { color: inherit; }
     transition: opacity 0.3s;
     background: repeating-linear-gradient(transparent 0 2px, rgba(0,0,0,0.28) 2px 4px);
 }
-.proj-thumb img { transition: transform 0.5s var(--ease-out); }
+.proj-thumb img, .proj-thumb video { transition: transform 0.5s var(--ease-out); }
 .proj-body h3::before {
     content: '▶';
     display: inline-block;
@@ -597,7 +605,7 @@ a, button { color: inherit; }
     .proj-card:hover::before { opacity: 1; }
     .proj-card:hover::after { opacity: 1; animation: reticle 0.55s ease-in-out infinite alternate; }
     .proj-card:hover .proj-thumb::after { opacity: 1; }
-    .proj-card:hover .proj-thumb img { transform: scale(1.06); animation: glitch 0.35s steps(1) 1; }
+    .proj-card:hover .proj-thumb :is(img, video) { transform: scale(1.06); animation: glitch 0.35s steps(1) 1; }
     .proj-card:hover .proj-sticker { animation: wiggle 0.4s ease-in-out infinite alternate; }
     .proj-card:hover .proj-body h3::before { width: 1.1em; animation: blink 0.8s steps(1) infinite; }
 }
@@ -632,7 +640,7 @@ a, button { color: inherit; }
     background: var(--c, var(--yellow));
     border-bottom: var(--line) solid var(--ink);
 }
-.proj-thumb img {
+.proj-thumb img, .proj-thumb video {
     position: absolute;
     inset: 0;
     width: 100%;
@@ -647,7 +655,7 @@ a, button { color: inherit; }
     z-index: 1;
 }
 .proj-card.mobile-project .proj-thumb { aspect-ratio: 3 / 4; background: var(--ink); }
-.proj-card.mobile-project .proj-thumb img { object-fit: contain; }
+.proj-card.mobile-project .proj-thumb :is(img, video) { object-fit: contain; }
 .proj-card.mobile-start { grid-column: 1; }
 .proj-body { padding: 18px 20px 20px; display: flex; flex-direction: column; flex: 1; }
 .proj-body h3 {
