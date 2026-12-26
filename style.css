@@ -72,14 +72,6 @@ a, button { color: inherit; }
 .pbtn-white { --bg: var(--white); }
 .pbtn-sm { padding: 7px 12px; font-size: 0.72rem; box-shadow: 3px 3px 0 var(--ink); }
 .pbtn-sm:hover { box-shadow: 5px 5px 0 var(--ink); }
-.pbtn-locked, .pbtn-locked:hover, .pbtn-locked:active {
-    --bg: var(--paper-2);
-    color: var(--ink-soft);
-    border-style: dashed;
-    box-shadow: none;
-    transform: none;
-    cursor: default;
-}
 
 .sticker {
     display: inline-block;
@@ -675,6 +667,9 @@ a, button { color: inherit; }
     background: var(--paper);
 }
 .proj-links { display: flex; gap: 10px; flex-wrap: wrap; margin-top: auto; }
+.proj-body .proj-note { margin: auto 0 10px; font-size: 0.85rem; }
+.proj-note strong { font-weight: 500; color: var(--ink); background: var(--yellow); padding: 1px 6px; user-select: all; }
+.proj-note + .proj-links { margin-top: 0; }
 
 /* ── Art (the fridge) ── */
 .art-showcase {
