@@ -329,6 +329,26 @@ const videoObs = new IntersectionObserver(entries => {
 }, { rootMargin: '200px 0px' });
 document.querySelectorAll('video.thumb-video').forEach(v => videoObs.observe(v));
 
+/* ── Potion cards: click to see the clip large ── */
+const potionDialog = document.getElementById('potionDialog');
+const potionDialogMedia = document.getElementById('potionDialogMedia');
+document.querySelectorAll('.potion-zoom').forEach(btn => btn.addEventListener('click', () => {
+    const small = btn.parentElement.querySelector('video, img');   // an <img> if the clip is missing
+    const big = small.cloneNode();
+    document.getElementById('potionDialogName').textContent = btn.closest('.potion-card').querySelector('h4').textContent;
+    potionDialogMedia.replaceChildren(big);
+    potionDialog.showModal();
+    if (big.matches('video')) {
+        big.muted = true;
+        if (!big.src) big.src = big.dataset.src;
+        big.currentTime = small.currentTime;
+        big.play().catch(() => {});
+    }
+}));
+document.getElementById('potionDialogClose').addEventListener('click', () => potionDialog.close());
+potionDialog.addEventListener('click', e => { if (e.target === potionDialog) potionDialog.close(); });
+potionDialog.addEventListener('close', () => potionDialogMedia.replaceChildren());
+
 /* ── Project cards: 3D tilt + glare following the mouse ── */
 if (!reducedMotion && window.matchMedia('(hover: hover)').matches) {
     projCards.forEach(card => {

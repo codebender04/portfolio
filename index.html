@@ -22,6 +22,7 @@
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#projects">Games</a></li>
+            <li><a href="#potions">Shaders</a></li>
             <li><a href="#art">Art</a></li>
             <li><a href="#audio">Music</a></li>
         </ul>
@@ -64,7 +65,7 @@
             </div>
             <dl class="char-stats">
                 <div><dt>Class</dt><dd>Gameplay Programmer</dd></div>
-                <div><dt>Sub-class</dt><dd>Pixel Artist / Audio Apprentice</dd></div>
+                <div><dt>Sub-class</dt><dd>Technical Artist / Pixel Artist</dd></div>
                 <div><dt>Main weapon</dt><dd>Unity + C#</dd></div>
             </dl>
             <ul class="char-bars">
@@ -113,13 +114,14 @@
                 </div>
             </div>
             <div class="patch-notes reveal">
-                <div class="patch-head">patch_notes_v2026.txt</div>
+                <div class="patch-head">patch_notes_v2027.txt</div>
                 <ul>
                     <li class="plus">1.5 years of professional Unity development</li>
                     <li class="plus">3+ years of indie dev &amp; game jams</li>
                     <li class="plus">Draws pixel art in Aseprite</li>
+                    <li class="plus">Makes shaders and VFX in Unity</li>
+                    <li class="plus">Models in Blender and lights scenes in Unity</li>
                     <li class="plus">Makes music in FL Studio &amp; Reaper</li>
-                    <li class="plus">Shipped on PC <em>and</em> mobile</li>
                     <li class="issue">Known issue: will talk about game feel for 45 minutes if asked</li>
                     <li class="issue">Known issue: can't play a game without wondering how it was made</li>
                 </ul>
@@ -152,11 +154,12 @@
             <div class="skill-group reveal">
                 <h3>Creative &amp; Supporting</h3>
                 <ul>
-                    <li class="skill-item"><div><span class="skill-name">Pixel Art (Aseprite)</span><span class="skill-quip">Some of my favourite work is in World 3.</span></div><div class="meter" style="--lvl:4" role="img" aria-label="Level 4 of 5"></div><span class="lv">LV4</span></li>
-                    <li class="skill-item"><div><span class="skill-name">Shader Graph &amp; HLSL</span><span class="skill-quip">Makes things glow. Sometimes on purpose.</span></div><div class="meter" style="--lvl:3" role="img" aria-label="Level 3 of 5"></div><span class="lv">LV3</span></li>
+                    <li class="skill-item"><div><span class="skill-name">Pixel Art (Aseprite)</span><span class="skill-quip">Some of my favourite work is in World 4.</span></div><div class="meter" style="--lvl:4" role="img" aria-label="Level 4 of 5"></div><span class="lv">LV4</span></li>
+                    <li class="skill-item"><div><span class="skill-name">Shader Graph &amp; HLSL</span><span class="skill-quip">Makes things glow on purpose now. See World 3.</span></div><div class="meter" style="--lvl:4" role="img" aria-label="Level 4 of 5"></div><span class="lv">LV4</span></li>
                     <li class="skill-item"><div><span class="skill-name">Game &amp; Level Design</span><span class="skill-quip">Lives for a good "aha!" moment in a puzzle.</span></div><div class="meter" style="--lvl:3" role="img" aria-label="Level 3 of 5"></div><span class="lv">LV3</span></li>
-                    <li class="skill-item"><div><span class="skill-name">Music &amp; SFX</span><span class="skill-quip">Not my strongest point, but I play the piano IRL.</span></div><div class="meter" style="--lvl:3" role="img" aria-label="Level 3 of 5"></div><span class="lv">LV3</span></li>
-                    <li class="skill-item"><div><span class="skill-name">3D Modeling</span><span class="skill-quip">Can make a really nice cube.</span></div><div class="meter" style="--lvl:2" role="img" aria-label="Level 2 of 5"></div><span class="lv">LV2</span></li>
+                    <li class="skill-item"><div><span class="skill-name">3D Modeling</span><span class="skill-quip">Knows at least 100 Blender shortcuts.</span></div><div class="meter" style="--lvl:3" role="img" aria-label="Level 3 of 5"></div><span class="lv">LV3</span></li>
+                    <li class="skill-item"><div><span class="skill-name">Unity Lighting</span><span class="skill-quip">Baked the lights. Moved one chair. Baking again.</span></div><div class="meter" style="--lvl:3" role="img" aria-label="Level 3 of 5"></div><span class="lv">LV3</span></li>
+                    <li class="skill-item"><div><span class="skill-name">Music &amp; SFX</span><span class="skill-quip">Not my strongest point, but I play the piano IRL.</span></div><div class="meter" style="--lvl:2" role="img" aria-label="Level 2 of 5"></div><span class="lv">LV2</span></li>
                 </ul>
             </div>
         </div>
@@ -393,10 +396,140 @@
     </div>
 </section>
 
-<section id="art" class="section section-dark">
+<section id="potions" class="section section-potion">
     <div class="section-inner">
         <div class="section-head reveal">
             <span class="world">World 3</span>
+            <h2 class="section-title">Potion shop</h2>
+            <p class="section-sub">Try out shader-brewed potions, free of charge.</p>
+        </div>
+
+        <article class="potion-hero reveal" style="--c:var(--purple)">
+            <span class="proj-sticker">Showcase</span>
+            <div class="proj-body">
+                <h3>Potions</h3>
+                <p>A small real-time shop where every bottle is a different effect. Throw one and it changes the room.
+                    Drink one and it changes how you see it. I modelled the room in Blender, lit it in Unity and built
+                    the effects in Shader Graph and VFX Graph.</p>
+                <ul class="project-tags">
+                    <li>Unity 6</li><li>URP</li><li>Shader Graph</li><li>VFX Graph</li><li>Blender</li><li>Lighting</li>
+                </ul>
+                <div class="proj-links">
+                    <a href="https://codebender04.itch.io/potions" class="pbtn pbtn-sm pbtn-red" target="_blank" rel="noopener">▶ Try it on itch</a>
+                </div>
+            </div>
+        </article>
+
+        <h3 class="potion-row-title reveal"><span>Drink it</span> Your view changes</h3>
+        <div class="potion-grid">
+            <article class="potion-card reveal" style="--c:var(--mint)">
+                <div class="proj-thumb">
+                    <video class="thumb-video" data-src="potions/tonic.mp4" data-fallback="potions/tonic.jpg" muted loop playsinline preload="none" aria-label="8-Bit Tonic: The room turns into a retro game."></video>
+                    <div class="proj-thumb-placeholder">8-Bit Tonic</div>
+                    <button class="potion-zoom" aria-label="Enlarge 8-Bit Tonic"><span aria-hidden="true">+</span></button>
+                </div>
+                <div class="potion-body">
+                    <h4>8-Bit Tonic</h4>
+                    <p>The room turns into a retro game.</p>
+                </div>
+            </article>
+            <article class="potion-card reveal" style="--c:var(--white)">
+                <div class="proj-thumb">
+                    <video class="thumb-video" data-src="potions/blank-page.mp4" data-fallback="potions/blank-page.jpg" muted loop playsinline preload="none" aria-label="Blank Page: Everything becomes a shaky ink drawing."></video>
+                    <div class="proj-thumb-placeholder">Blank Page</div>
+                    <button class="potion-zoom" aria-label="Enlarge Blank Page"><span aria-hidden="true">+</span></button>
+                </div>
+                <div class="potion-body">
+                    <h4>Blank Page</h4>
+                    <p>Everything becomes a shaky ink drawing.</p>
+                </div>
+            </article>
+            <article class="potion-card reveal" style="--c:var(--red)">
+                <div class="proj-thumb">
+                    <video class="thumb-video" data-src="potions/pop-art.mp4" data-fallback="potions/pop-art.jpg" muted loop playsinline preload="none" aria-label="Pop! Art: Step inside a printed comic."></video>
+                    <div class="proj-thumb-placeholder">Pop! Art</div>
+                    <button class="potion-zoom" aria-label="Enlarge Pop! Art"><span aria-hidden="true">+</span></button>
+                </div>
+                <div class="potion-body">
+                    <h4>Pop! Art</h4>
+                    <p>Step inside a printed comic.</p>
+                </div>
+            </article>
+        </div>
+
+        <h3 class="potion-row-title reveal"><span>Throw it</span> The room changes</h3>
+        <div class="potion-grid">
+            <article class="potion-card reveal" style="--c:var(--yellow)">
+                <div class="proj-thumb">
+                    <video class="thumb-video" data-src="potions/wildfire.mp4" data-fallback="potions/wildfire.jpg" muted loop playsinline preload="none" aria-label="Bottled Wildfire: Burns holes right through the furniture."></video>
+                    <div class="proj-thumb-placeholder">Bottled Wildfire</div>
+                    <button class="potion-zoom" aria-label="Enlarge Bottled Wildfire"><span aria-hidden="true">+</span></button>
+                </div>
+                <div class="potion-body">
+                    <h4>Bottled Wildfire</h4>
+                    <p>Burns holes right through the furniture.</p>
+                </div>
+            </article>
+            <article class="potion-card reveal" style="--c:var(--sky)">
+                <div class="proj-thumb">
+                    <video class="thumb-video" data-src="potions/winter.mp4" data-fallback="potions/winter.jpg" muted loop playsinline preload="none" aria-label="Winter's Breath: Traps nearby things in one block of ice."></video>
+                    <div class="proj-thumb-placeholder">Winter's Breath</div>
+                    <button class="potion-zoom" aria-label="Enlarge Winter's Breath"><span aria-hidden="true">+</span></button>
+                </div>
+                <div class="potion-body">
+                    <h4>Winter's Breath</h4>
+                    <p>Traps nearby things in one block of ice.</p>
+                </div>
+            </article>
+            <article class="potion-card reveal" style="--c:var(--mint)">
+                <div class="proj-thumb">
+                    <video class="thumb-video" data-src="potions/green-thumb.mp4" data-fallback="potions/green-thumb.jpg" muted loop playsinline preload="none" aria-label="Green Thumb: Moss and flowers take over the shop."></video>
+                    <div class="proj-thumb-placeholder">Green Thumb</div>
+                    <button class="potion-zoom" aria-label="Enlarge Green Thumb"><span aria-hidden="true">+</span></button>
+                </div>
+                <div class="potion-body">
+                    <h4>Green Thumb</h4>
+                    <p>Moss and flowers take over the shop.</p>
+                </div>
+            </article>
+            <article class="potion-card reveal" style="--c:var(--pink)">
+                <div class="proj-thumb">
+                    <video class="thumb-video" data-src="potions/fizzy-lift.mp4" data-fallback="potions/fizzy-lift.jpg" muted loop playsinline preload="none" aria-label="Fizzy Lift: Furniture floats off in soap bubbles."></video>
+                    <div class="proj-thumb-placeholder">Fizzy Lift</div>
+                    <button class="potion-zoom" aria-label="Enlarge Fizzy Lift"><span aria-hidden="true">+</span></button>
+                </div>
+                <div class="potion-body">
+                    <h4>Fizzy Lift</h4>
+                    <p>Furniture floats off in soap bubbles.</p>
+                </div>
+            </article>
+            <article class="potion-card reveal" style="--c:var(--purple)">
+                <div class="proj-thumb">
+                    <video class="thumb-video" data-src="potions/abyss.mp4" data-fallback="potions/abyss.jpg" muted loop playsinline preload="none" aria-label="Pocket Abyss: A small black hole."></video>
+                    <div class="proj-thumb-placeholder">Pocket Abyss</div>
+                    <button class="potion-zoom" aria-label="Enlarge Pocket Abyss"><span aria-hidden="true">+</span></button>
+                </div>
+                <div class="potion-body">
+                    <h4>Pocket Abyss</h4>
+                    <p>A small black hole.</p>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<dialog class="potion-dialog" id="potionDialog" aria-labelledby="potionDialogName">
+    <div class="potion-dialog-bar">
+        <span id="potionDialogName"></span>
+        <button class="pbtn pbtn-sm pbtn-white" id="potionDialogClose">Close</button>
+    </div>
+    <div class="potion-dialog-media" id="potionDialogMedia"></div>
+</dialog>
+
+<section id="art" class="section section-dark">
+    <div class="section-inner">
+        <div class="section-head reveal">
+            <span class="world">World 4</span>
             <h2 class="section-title">The gallery</h2>
             <p class="section-sub">Pixel art, proudly stuck on with tape.</p>
         </div>
@@ -442,7 +575,7 @@
 <section id="audio" class="section section-pink">
     <div class="section-inner">
         <div class="section-head reveal">
-            <span class="world">World 4</span>
+            <span class="world">World 5</span>
             <h2 class="section-title">Sound test</h2>
             <p class="section-sub">Music I've made. Headphones recommended, judgement not.</p>
         </div>
